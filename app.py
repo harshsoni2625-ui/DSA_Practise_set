@@ -203,7 +203,7 @@ st.divider()
 st.subheader("4. Sort dataset using Quick Sort")
 sort_col1, sort_col2 = st.columns(2)
 sort_column = sort_col1.selectbox("Sort by column", all_columns, key="sort_column")
-sort_order = sort_col2.selectbox("Sort order", ["Ascending", "Descending"])
+sort_order = sort_col2.selectbox("Sort order", ["Descending"])
 if st.button("Run Quick Sort", type="primary"):
     records = frame.to_dict(orient="records")
     sorted_records, sort_comparisons = quick_sort_records(records, sort_column, sort_order == "Descending")
